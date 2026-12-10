@@ -82,7 +82,7 @@ video{width:100%;margin-top:10px;border-radius:8px}
 
 <script>
 var $=function(i){return document.getElementById(i)};
-var ADMIN={u:"admin",m:"09120000000",p:"admin1234"};
+var ADMIN={u:"admin",m:"09120000000",p:"58294716"};
 function en(s){return String(s).replace(/[۰-۹]/g,function(d){return "۰۱۲۳۴۵۶۷۸۹".indexOf(d)}).replace(/[٠-٩]/g,function(d){return "٠١٢٣٤٥٦٧٨٩".indexOf(d)}).trim()}
 function load(){try{return JSON.parse(localStorage.getItem("rc_users")||"[]")}catch(e){return []}}
 function save(u){try{localStorage.setItem("rc_users",JSON.stringify(u));return true}catch(e){return false}}
